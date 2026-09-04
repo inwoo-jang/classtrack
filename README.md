@@ -7,7 +7,7 @@ Spring Boot 백엔드와 Vue 프론트엔드로 이루어져 있다.
 
 | | |
 |---|---|
-| 백엔드 | Java 21, Spring Boot 4.1, Spring Data JPA, AspectJ |
+| 백엔드 | Java 25, Spring Boot 4.1, Spring Data JPA, AspectJ |
 | DB | PostgreSQL (Neon) |
 | 프론트엔드 | Vue 3, TypeScript, Vite |
 
